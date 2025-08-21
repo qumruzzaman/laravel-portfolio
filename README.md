@@ -66,9 +66,6 @@ portfolio-website/
 │   │   └── blog.blade.php
 ├── routes/
 │   └── web.php
-├── public/
-│   └── css/
-│       └── app.css (if using Tailwind CSS)
 ├── README.md
 ```
 Running the Application
