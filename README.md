@@ -48,8 +48,8 @@ Access the Website:
 Open http://localhost:8000 in your browser.
 
 
-
-Project Structure
+## Project Structure
+```
 portfolio-website/
 ├── app/
 │   ├── Http/
@@ -70,7 +70,7 @@ portfolio-website/
 │   └── css/
 │       └── app.css (if using Tailwind CSS)
 ├── README.md
-
+```
 Running the Application
 
 Start the Laravel development server: php artisan serve
